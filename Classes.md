@@ -1,5 +1,3 @@
-# Classes
-
 ## Block
 Representing a single block on the blockchain.
 
