@@ -1,0 +1,1 @@
+Welcome to the ece496-blockchain-simulator wiki!
